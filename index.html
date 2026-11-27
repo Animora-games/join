@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animora Run — كن مختبراً</title>
+<meta name="description" content="Animora Run on Google Play: join the testers in two taps.">
+<meta property="og:title" content="سباق أنيمورا – Animora Run">
+<meta property="og:description" content="انضم للمختبرين بخطوتين">
+<meta property="og:image" content="https://animora-games.github.io/join/shot.jpg">
+<link rel="icon" href="icon.jpg">
+<style>
+  :root { --crimson:#c8102e; --crimson-d:#7a0a1c; --gold:#f0b038; --cream:#fdf3dc; --ink:#120c10; --muted:#d9c9b4; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: "Segoe UI", Tahoma, system-ui, sans-serif; color:var(--cream);
+         background: radial-gradient(circle at 50% 18%, #8e1426 0%, #3a0812 45%, var(--ink) 100%); min-height:100vh; }
+  main { max-width:460px; margin:0 auto; padding:24px 16px 40px; text-align:center; }
+  .lang { position:absolute; top:12px; left:12px; background:none; border:1px solid var(--gold); color:var(--gold);
+          border-radius:20px; padding:6px 14px; font-size:14px; cursor:pointer; }
+  [dir=ltr] .lang { left:auto; right:12px; }
+  .icon { width:96px; height:96px; border-radius:22px; box-shadow:0 0 0 3px var(--gold), 0 8px 30px #000a; margin-top:20px; }
+  h1 { color:var(--gold); font-size:30px; margin:14px 0 4px; }
+  .sub { color:var(--muted); margin:0 0 18px; font-size:16px; line-height:1.6; }
+  .count { display:inline-block; background:#0007; border:1px solid var(--gold); border-radius:999px; padding:6px 16px; color:var(--gold); font-weight:700; margin-bottom:18px; }
+  .shot { width:62%; max-width:220px; border-radius:16px; border:3px solid var(--gold); box-shadow:0 10px 30px #000b; }
+  .step { background:#0009; border:1px solid #f0b03855; border-radius:18px; padding:16px; margin:16px 0; text-align:start; }
+  .num { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--gold); color:var(--ink); font-weight:800; margin-inline-end:8px; }
+  .step h2 { display:inline; font-size:19px; margin:0; }
+  .step p { color:var(--muted); margin:10px 0 12px; font-size:15px; line-height:1.6; }
+  .btn { display:block; text-decoration:none; text-align:center; font-weight:800; font-size:19px; padding:16px; border-radius:14px;
+         background:var(--crimson); color:var(--cream); border:2px solid var(--gold); box-shadow:0 6px 0 var(--crimson-d); }
+  .btn:active { transform:translateY(3px); box-shadow:0 3px 0 var(--crimson-d); }
+  .tap { color:var(--gold); font-weight:700; }
+  .note { font-size:14px; color:var(--muted); margin-top:18px; line-height:1.7; }
+  .yt { color:var(--gold); }
+  [data-l] { display:none; } html[lang=ar] [data-l=ar], html[lang=en] [data-l=en] { display:revert; }
+</style>
+</head>
+<body>
+<button class="lang" onclick="setLang(document.documentElement.lang === 'ar' ? 'en' : 'ar')"><span data-l="ar">English</span><span data-l="en">العربية</span></button>
+<main>
+  <img class="icon" src="icon.jpg" alt="Animora Run">
+  <h1><span data-l="ar">سباق أنيمورا</span><span data-l="en">Animora Run</span></h1>
+  <p class="sub"><span data-l="ar">لعبتي الأولى على Google Play تحتاجك! كن من أوائل من يلعبها… بخطوتين فقط.</span>
+     <span data-l="en">My first game on Google Play needs you! Be one of the first players — just two steps.</span></p>
+  <img class="shot" src="shot.jpg" alt="gameplay">
+
+  <div class="step">
+    <span class="num">1</span><h2><span data-l="ar">انضم للمختبرين</span><span data-l="en">Join the testers</span></h2>
+    <p><span data-l="ar">اضغط الزر، ثم اضغط <span class="tap">«الانضمام إلى المجموعة / Join group»</span>. استخدم نفس حساب Google الموجود على هاتفك.</span>
+       <span data-l="en">Tap the button, then tap <span class="tap">“Join group”</span>. Use the same Google account as on your phone.</span></p>
+    <a class="btn" href="https://groups.google.com/g/animora-run-testers" target="_blank" rel="noopener"><span data-l="ar">① انضم الآن</span><span data-l="en">① Join now</span></a>
+  </div>
+
+  <div class="step">
+    <span class="num">2</span><h2><span data-l="ar">حمّل اللعبة</span><span data-l="en">Get the game</span></h2>
+    <p><span data-l="ar">اضغط <span class="tap">«أصبح مختبِراً / Become a tester»</span> ثم <span class="tap">«تنزيل من Google Play»</span>.</span>
+       <span data-l="en">Tap <span class="tap">“Become a tester”</span>, then <span class="tap">“Download it on Google Play”</span>.</span></p>
+    <a class="btn" href="https://play.google.com/apps/testing/com.animora.run" target="_blank" rel="noopener"><span data-l="ar">② حمّل اللعبة</span><span data-l="en">② Download the game</span></a>
+  </div>
+
+  <p class="note"><span data-l="ar">🙏 ابقَ مختبراً 14 يوماً على الأقل حتى تنزل اللعبة للجميع.<br>شكراً لك ❤️ — <a class="yt" href="https://www.youtube.com/@animora-e1f" target="_blank" rel="noopener">Animora على يوتيوب</a></span>
+     <span data-l="en">🙏 Please stay a tester for at least 14 days so the game can be released to everyone.<br>Thank you ❤️ — <a class="yt" href="https://www.youtube.com/@animora-e1f" target="_blank" rel="noopener">Animora on YouTube</a></span></p>
+</main>
+<script>
+  function setLang(l) { document.documentElement.lang = l; document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'; try { localStorage.setItem('lang', l); } catch (e) {} }
+  var saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var q = new URLSearchParams(location.search).get('lang');
+  setLang(q || saved || ((navigator.language || 'ar').toLowerCase().startsWith('ar') ? 'ar' : 'en'));
+</script>
+</body>
+</html>
