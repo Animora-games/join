@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Animora Run — كن مختبراً</title>
-<meta name="description" content="Animora Run on Google Play: join the testers in two taps.">
+<title>Animora Run — انضم لفريق المطوّرين</title>
+<meta name="description" content="Animora Run on Google Play: join the Animora developer team in two taps.">
 <meta property="og:title" content="سباق أنيمورا – Animora Run">
-<meta property="og:description" content="انضم للمختبرين بخطوتين">
+<meta property="og:description" content="انضم لفريق مطوّري أنيمورا بخطوتين">
 <meta property="og:image" content="https://animora-games.github.io/join/shot.jpg">
 <link rel="icon" href="icon.jpg">
 <style>
@@ -22,7 +22,13 @@
   h1 { color:var(--gold); font-size:30px; margin:14px 0 4px; }
   .sub { color:var(--muted); margin:0 0 18px; font-size:16px; line-height:1.6; }
   .count { display:inline-block; background:#0007; border:1px solid var(--gold); border-radius:999px; padding:6px 16px; color:var(--gold); font-weight:700; margin-bottom:18px; }
-  .shot { width:62%; max-width:220px; border-radius:16px; border:3px solid var(--gold); box-shadow:0 10px 30px #000b; }
+  .shots { display:flex; gap:8px; justify-content:center; }
+  .shot { width:31%; max-width:140px; border-radius:14px; border:3px solid var(--gold); box-shadow:0 10px 30px #000b; }
+  .shot.mid { transform:translateY(-10px); }
+  .badge { display:inline-block; background:var(--gold); color:var(--ink); font-weight:800; border-radius:999px; padding:4px 14px; font-size:14px; margin-bottom:10px; }
+  .perks { text-align:start; background:#0009; border:1px solid #f0b03855; border-radius:18px; padding:14px 18px; margin:16px 0 0; }
+  .perks li { margin:6px 0; color:var(--cream); font-size:15px; line-height:1.5; }
+  .perks ul { margin:0; padding-inline-start:20px; }
   .step { background:#0009; border:1px solid #f0b03855; border-radius:18px; padding:16px; margin:16px 0; text-align:start; }
   .num { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--gold); color:var(--ink); font-weight:800; margin-inline-end:8px; }
   .step h2 { display:inline; font-size:19px; margin:0; }
@@ -41,15 +47,24 @@
 <main>
   <img class="icon" src="icon.jpg" alt="Animora Run">
   <h1><span data-l="ar">سباق أنيمورا</span><span data-l="en">Animora Run</span></h1>
-  <p class="sub"><span data-l="ar">لعبتي الأولى على Google Play تحتاجك! كن من أوائل من يلعبها… بخطوتين فقط.</span>
-     <span data-l="en">My first game on Google Play needs you! Be one of the first players — just two steps.</span></p>
-  <img class="shot" src="shot.jpg" alt="gameplay">
+  <div class="badge"><span data-l="ar">🛠️ فريق مطوّري أنيمورا</span><span data-l="en">🛠️ Animora developer team</span></div>
+  <p class="sub"><span data-l="ar">ادخل فريق تطوير لعبتي! جرّب كل إصدار جديد قبل الجميع وساعدني لتصل اللعبة لكل العالم… بخطوتين فقط.</span>
+     <span data-l="en">Enter the team behind my game! Play every new version before everyone and help it reach the whole world — just two steps.</span></p>
+  <div class="shots"><img class="shot" src="shot2.jpg" alt="turbo scooter"><img class="shot mid" src="shot.jpg" alt="magic broom"><img class="shot" src="shot3.jpg" alt="drone chase"></div>
+
+  <div class="perks">
+    <ul>
+      <li><span data-l="ar">🎮 تلعب الإصدار الجديد 1.0.0 قبل الجميع: المكنسة السحرية، سكوتر التيربو ومطاردة الدرون</span><span data-l="en">🎮 Play the new 1.0.0 first: the magic broom, the turbo scooter and the drone chase</span></li>
+      <li><span data-l="ar">💡 ترسل أفكارك وتساعدني في اختيار الإضافات القادمة</span><span data-l="en">💡 Send your ideas and help choose what comes next</span></li>
+      <li><span data-l="ar">🚀 بمساعدتك تُنشر اللعبة للجميع على Google Play</span><span data-l="en">🚀 With your help the game gets released to everyone on Google Play</span></li>
+    </ul>
+  </div>
 
   <div class="step">
-    <span class="num">1</span><h2><span data-l="ar">انضم للمختبرين</span><span data-l="en">Join the testers</span></h2>
+    <span class="num">1</span><h2><span data-l="ar">ادخل فريق المطوّرين</span><span data-l="en">Enter the developer team</span></h2>
     <p><span data-l="ar">اضغط الزر، ثم اضغط <span class="tap">«الانضمام إلى المجموعة / Join group»</span>. استخدم نفس حساب Google الموجود على هاتفك.</span>
        <span data-l="en">Tap the button, then tap <span class="tap">“Join group”</span>. Use the same Google account as on your phone.</span></p>
-    <a class="btn" href="https://groups.google.com/g/animora-run-testers" target="_blank" rel="noopener"><span data-l="ar">① انضم الآن</span><span data-l="en">① Join now</span></a>
+    <a class="btn" href="https://groups.google.com/g/animora-run-testers" target="_blank" rel="noopener"><span data-l="ar">① انضم للفريق</span><span data-l="en">① Join the team</span></a>
   </div>
 
   <div class="step">
@@ -59,8 +74,8 @@
     <a class="btn" href="https://play.google.com/apps/testing/com.animora.run" target="_blank" rel="noopener"><span data-l="ar">② حمّل اللعبة</span><span data-l="en">② Download the game</span></a>
   </div>
 
-  <p class="note"><span data-l="ar">🙏 ابقَ مختبراً 14 يوماً على الأقل حتى تنزل اللعبة للجميع.<br>شكراً لك ❤️ — <a class="yt" href="https://www.youtube.com/@animora-e1f" target="_blank" rel="noopener">Animora على يوتيوب</a></span>
-     <span data-l="en">🙏 Please stay a tester for at least 14 days so the game can be released to everyone.<br>Thank you ❤️ — <a class="yt" href="https://www.youtube.com/@animora-e1f" target="_blank" rel="noopener">Animora on YouTube</a></span></p>
+  <p class="note"><span data-l="ar">🙏 ابقَ في الفريق 14 يوماً على الأقل حتى تنزل اللعبة للجميع.<br>شكراً لك ❤️ — <a class="yt" href="https://www.youtube.com/@animora-e1f" target="_blank" rel="noopener">Animora على يوتيوب</a></span>
+     <span data-l="en">🙏 Please stay in the team for at least 14 days so the game can be released to everyone.<br>Thank you ❤️ — <a class="yt" href="https://www.youtube.com/@animora-e1f" target="_blank" rel="noopener">Animora on YouTube</a></span></p>
 </main>
 <script>
   function setLang(l) { document.documentElement.lang = l; document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'; try { localStorage.setItem('lang', l); } catch (e) {} }
